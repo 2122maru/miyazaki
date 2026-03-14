@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Google Calendar Integration//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTART:20260314T010000Z
+DTEND:20260314T070000Z
+SUMMARY:第7回 UMK住まい博（1日目）
+DESCRIPTION:家づくりをお考えの方必見の住宅情報展示会。ハウスメーカー・工務店が一堂に集まります。\nアンパンマンショー・みやざき犬ダンスショー・ゆっぴーふわふわ・キッチンカーなど子どもも楽しめるコンテンツ多数。\n\nお問い合わせ：UMKテレビ宮崎営業部 TEL：0985-31-5141（平日 10:00〜17:30）\n詳細：https://www.umk.co.jp/event/other/7-umk-sumaihaku.html
+LOCATION:UMKスポーツスタジオ（テレビ宮崎横）宮崎県宮崎市祇園2-78
+URL:https://www.umk.co.jp/event/other/7-umk-sumaihaku.html
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260315T010000Z
+DTEND:20260315T070000Z
+SUMMARY:第7回 UMK住まい博（2日目）
+DESCRIPTION:家づくりをお考えの方必見の住宅情報展示会。ハウスメーカー・工務店が一堂に集まります。\nアンパンマンショー・みやざき犬ダンスショー・ゆっぴーふわふわ・キッチンカーなど子どもも楽しめるコンテンツ多数。\n\nお問い合わせ：UMKテレビ宮崎営業部 TEL：0985-31-5141（平日 10:00〜17:30）\n詳細：https://www.umk.co.jp/event/other/7-umk-sumaihaku.html
+LOCATION:UMKスポーツスタジオ（テレビ宮崎横）宮崎県宮崎市祇園2-78
+URL:https://www.umk.co.jp/event/other/7-umk-sumaihaku.html
+END:VEVENT
+END:VCALENDAR
